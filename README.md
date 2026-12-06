@@ -1,68 +1,61 @@
-💬 React Firebase Chat App
+# 💬 React Firebase Chat App
 
-Bu proje, React ve Firebase kullanılarak geliştirilmiş gerçek zamanlı bir sohbet (chat) uygulamasıdır.
-Kullanıcılar Google ile giriş yaparak sohbet odalarına katılabilir, mesaj gönderebilir ve gerçek zamanlı konuşma gerçekleştirebilirler.
+React ve Firebase kullanılarak geliştirilmiş gerçek zamanlı bir sohbet uygulamasıdır. Kullanıcılar Google hesaplarıyla giriş yapabilir, sohbet odalarına katılabilir ve diğer kullanıcılarla anlık olarak mesajlaşabilir.
 
-🖼️ Ekran Görüntüsü
+## 🖼️ Ekran Görüntüsü
 
-![](./Chat.gif)
+![Chat App](./Chat.gif)
 
-🚀 Özellikler
+## 🚀 Özellikler
 
-🔐 Google Authentication (Firebase Auth) ile giriş
+- 🔐 **Google Authentication:** Firebase Authentication ile Google üzerinden giriş.
+- 💬 **Gerçek Zamanlı Mesajlaşma:** Firebase Firestore ile anlık mesaj gönderme ve alma.
+- 🏠 **Sohbet Odaları:** Oda bazlı sohbet sistemi.
+- 👤 **Protected Routes:** Kullanıcı kimlik doğrulamasına dayalı korumalı sayfalar.
+- ⚡ **Hızlı Geliştirme:** Vite geliştirme ortamı.
+- 🎨 **Modern Arayüz:** Sade ve kullanıcı dostu tasarım.
 
-💬 Gerçek zamanlı mesajlaşma (Firebase Firestore)
+## 🧩 Kullanılan Teknolojiler
 
-🏠 Sohbet odaları (room bazlı yapı)
+| Teknoloji | Kullanım Amacı |
+|---|---|
+| React | Kullanıcı arayüzü ve bileşen yönetimi |
+| Firebase Authentication | Google ile kullanıcı girişi |
+| Firebase Firestore | Gerçek zamanlı mesajlaşma ve veri yönetimi |
+| React Router DOM | Sayfa yönlendirme ve korumalı rotalar |
+| Vite | Geliştirme ve derleme ortamı |
+| CSS / Tailwind CSS | Arayüz ve stil yönetimi |
 
-👤 Kullanıcı kimlik doğrulama koruması (Protected Routes)
+## 📦 Kurulum
 
-⚡ Vite ile hızlı geliştirme ortamı
+Projeyi yerel bilgisayarında çalıştırmak için aşağıdaki adımları izle:
 
-🎨 Modern ve sade kullanıcı arayüzü (Tailwind / CSS)
-
-🧩 Kullanılan Teknolojiler
-
-⚛️ React-UI bileşenleri
-
-🔥 Firebase-Authentication & Firestore
-
-🧭 React Router DOM-Sayfa yönlendirme
-
-⚡ Vite-Hızlı geliştirme ortamı
-
-💅 CSS / Tailwind-Stil yönetimi
-
-📦 Kurulum
-
-Projeyi kendi bilgisayarında çalıştırmak için aşağıdaki adımları izle:
-
+```bash
 # Depoyu klonla
-
-git clone https://github.com/furkan-culha/Chat
+git clone https://github.com/furkan-culha/Chat.git
 
 # Proje klasörüne gir
-
-cd firebase-chat
+cd Chat
 
 # Bağımlılıkları yükle
-
 npm install
 
 # Geliştirme sunucusunu başlat
-
 npm run dev
+```
 
-🧠 Öğrenilenler
+> **Not:** Uygulamayı çalıştırabilmek için Firebase projesi oluşturmalı ve gerekli Firebase yapılandırma bilgilerini projeye eklemelisin.
 
-Bu projeyi geliştirirken şunları öğrendim:
+## 🧠 Öğrenilenler
 
-Firebase Authentication ile kullanıcı girişi
+Bu projeyi geliştirirken edindiğim deneyimler:
 
-Firestore kullanarak gerçek zamanlı veri yönetimi
+- Firebase Authentication ile Google üzerinden OAuth 2.0 kimlik doğrulama.
+- Firestore kullanarak gerçek zamanlı veri yönetimi.
+- React Router DOM ile korumalı sayfalar oluşturma.
+- Component tabanlı ve modüler React mimarisi.
+- Firebase servislerini React uygulamasına entegre etme.
 
-React Router DOM ile korumalı sayfalar (Protected Routes) oluşturma
+---
 
-Component bazlı modüler yapı kurma
-
-Google ile OAuth 2.0 kimlik doğrulama
+⭐ **Projeyi beğendiysen GitHub üzerinden yıldız verebilirsin!**
