@@ -39,7 +39,7 @@ Projeyi kendi bilgisayarında çalıştırmak için aşağıdaki adımları izle
 
 # Depoyu klonla
 
-git clone https://github.com/ualperen41/Chat
+git clone https://github.com/furkan-culha/Chat
 
 # Proje klasörüne gir
 
